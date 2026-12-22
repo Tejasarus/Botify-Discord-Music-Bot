@@ -1,0 +1,5 @@
+discord.py[voice]==2.7.1
+davey==0.2.1
+yt-dlp[default]==2026.12.12
+imageio-ffmpeg==0.8.2
+deno==2.9.9

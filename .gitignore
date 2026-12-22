@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.token
+apikeys.py
+cookies*.txt
+*.log
+*.zip
